@@ -7,9 +7,9 @@ I'm interested in application security, network defense and how systems behave w
 ### 🔐 Featured projects
 
 - **[js-taint-analyzer](https://github.com/Madalena-bdd/js-taint-analyzer)**: static analysis tool that detects injection vulnerabilities in JavaScript by tracking explicit and implicit information flows *(Python)*
-- **[projeto-integrado-honeypots](https://github.com/Madalena-bdd/projeto-integrado-honeypots)**: hybrid honeypot infrastructure with a centralized ELK pipeline for live attack data collection and malware classification
-- **[SIRS-Projeto-Grupo1](https://github.com/Madalena-bdd/SIRS-Projeto-Grupo1)**: microsegmented network defense with firewall policies, VPNs and IDS (Snort) on Kathará *(Shell)*
-- **[SOproject](https://github.com/Madalena-bdd/SOproject)**: concurrent key-value store in C with POSIX APIs, IPC and Pthreads *(C)*
+- **[honeypot-threat-intel](https://github.com/Madalena-bdd/honeypot-threat-intel)**: hybrid honeypot infrastructure with a centralized ELK pipeline for live attack data collection and malware classification
+- **[microsegmented-network-defense](https://github.com/Madalena-bdd/microsegmented-network-defense)**: microsegmented network defense with firewall policies, VPNs and IDS (Snort) on Kathará *(Shell)*
+- **[concurrent-kv-store](https://github.com/Madalena-bdd/concurrent-kv-store)**: concurrent key-value store in C with POSIX APIs, IPC and Pthreads *(C)*
 
 ### 🛠️ Tech
 
